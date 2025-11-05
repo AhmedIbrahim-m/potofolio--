@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Momen Mohamed • Fullstack Developer</title>
+    <meta name="description" content="Portfolio of Momen Mohamed — Fullstack Developer specializing in web and mobile development.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%230ff' d='M8 32c0-13.255 10.745-24 24-24s24 10.745 24 24S45.255 56 32 56 8 45.255 8 32Zm18.5-9.5h11a2.5 2.5 0 0 1 0 5h-11a2.5 2.5 0 1 1 0-5Zm-3 8h17a2.5 2.5 0 0 1 0 5h-17a2.5 2.5 0 1 1 0-5Zm3 8h11a2.5 2.5 0 0 1 0 5h-11a2.5 2.5 0 1 1 0-5Z'/%3E%3C/svg%3E"/>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+        <div class="container header-inner">
+            <a href="#" class="brand" aria-label="Homepage">
+                <span class="brand-mark">MM</span>
+                <span class="brand-text">Momen<span class="accent">Mohamed</span></span>
+            </a>
+            <nav class="nav" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero" aria-label="Intro">
+            <div class="hero-bg" aria-hidden="true"></div>
+            <div class="container hero-inner">
+                <span class="chip">Fullstack Developer</span>
+                <h1 class="hero-title">Hi, I'm <span class="accent">Momen Mohamed</span></h1>
+                <p class="hero-subtitle">Passionate software engineer crafting efficient solutions with modern technologies. Specializing in web and mobile development.</p>
+
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        <span class="icon" aria-hidden="true">✉️</span>
+                        Get in Touch
+                    </a>
+                    <a href="#projects" class="btn btn-ghost">View Projects</a>
+                </div>
+
+                <ul class="social-list" aria-label="Social links">
+                    <li><a class="social" href="https://github.com/" target="_blank" rel="noreferrer noopener" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.475 2 2 6.588 2 12.253c0 4.52 2.865 8.35 6.839 9.704.5.096.683-.221.683-.49 0-.242-.01-1.046-.015-1.899-2.782.617-3.369-1.214-3.369-1.214-.455-1.178-1.112-1.492-1.112-1.492-.909-.637.068-.624.068-.624 1.004.072 1.532 1.055 1.532 1.055.893 1.575 2.344 1.12 2.915.857.091-.664.35-1.12.636-1.377-2.22-.257-4.555-1.142-4.555-5.084 0-1.123.39-2.04 1.03-2.759-.104-.258-.447-1.296.098-2.703 0 0 .84-.273 2.75 1.054A9.292 9.292 0 0 1 12 6.845c.851.004 1.706.116 2.505.34 1.909-1.327 2.748-1.054 2.748-1.054.547 1.407.204 2.445.101 2.703.64.72 1.028 1.636 1.028 2.76 0 3.953-2.339 4.824-4.566 5.076.359.316.679.94.679 1.895 0 1.369-.012 2.471-.012 2.807 0 .271.18.59.688.489A10.03 10.03 0 0 0 22 12.253C22 6.588 17.523 2 12 2Z"/></svg>
+                    </a></li>
+                    <li><a class="social" href="https://www.linkedin.com/" target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5.001 2.5 2.5 0 0 0 0-5ZM3 9h4v12H3zM14.5 9A5.51 5.51 0 0 0 9 14.5V21h4v-6.5a2.5 2.5 0 0 1 5 0V21h4v-6.5C22 11.015 18.985 8 15.5 8c-1.454 0-2.767.57-3.7 1.498V9z"/></svg>
+                    </a></li>
+                    <li><a class="social" href="mailto:hello@example.com" aria-label="Email">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v11A2.5 2.5 0 0 1 19.5 20h-15A2.5 2.5 0 0 1 2 17.5v-11Zm2.5-.5 7.5 5 7.5-5H4.5Zm15 2.4-7.2 4.8a1.5 1.5 0 0 1-1.6 0L3.5 8.4V17.5c0 .276.224.5.5.5h15a.5.5 0 0 0 .5-.5V8.4Z"/></svg>
+                    </a></li>
+                    <li><a class="social" href="tel:+000000000" aria-label="Phone">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 5a1 1 0 0 1 1-1h3.49a1 1 0 0 1 1 1c0 1.24.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.19 2.2Z"/></svg>
+                    </a></li>
+                </ul>
+
+                <div class="scroll-indicator" aria-hidden="true">
+                    <span class="wheel"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="container grid two">
+                <div>
+                    <h2>About</h2>
+                    <p>I build performant, accessible interfaces and scalable backends. I focus on developer experience, reliability, and clean design systems. When I am not coding, I explore UI animation and micro-interactions.</p>
+                </div>
+                <div class="card">
+                    <h3>Highlights</h3>
+                    <ul class="list">
+                        <li>5+ years building fullstack apps</li>
+                        <li>React, Next.js, Node.js, Express</li>
+                        <li>TypeScript, REST, GraphQL</li>
+                        <li>CI/CD, testing, performance tuning</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section">
+            <div class="container">
+                <h2>Services</h2>
+                <div class="grid three services">
+                    <article class="service">
+                        <h3>Web Apps</h3>
+                        <p>Responsive, accessible, and fast SPA/SSR apps tailored to your product goals.</p>
+                        <ul class="list">
+                            <li>Design systems</li>
+                            <li>Performance tuning</li>
+                            <li>Accessibility (WCAG)</li>
+                        </ul>
+                    </article>
+                    <article class="service">
+                        <h3>APIs & Backends</h3>
+                        <p>Secure REST/GraphQL APIs with clean architecture and observability.</p>
+                        <ul class="list">
+                            <li>Auth & RBAC</li>
+                            <li>Testing & CI/CD</li>
+                            <li>Monitoring</li>
+                        </ul>
+                    </article>
+                    <article class="service">
+                        <h3>Mobile</h3>
+                        <p>Cross‑platform experiences with native feel and reliable offline support.</p>
+                        <ul class="list">
+                            <li>React Native</li>
+                            <li>Design to code</li>
+                            <li>App store delivery</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>Selected Projects</h2>
+                <div class="grid three project-grid">
+                    <article class="project-card">
+                        <div class="project-media gradient-1"></div>
+                        <h3>Analytics Dashboard</h3>
+                        <p>Modular dashboard with real‑time charts, filters, and role-based access.</p>
+                        <div class="tags"><span>React</span><span>TypeScript</span><span>Chart.js</span></div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-media gradient-2"></div>
+                        <h3>E‑commerce Platform</h3>
+                        <p>Headless storefront with fast search, checkout, and order tracking.</p>
+                        <div class="tags"><span>Next.js</span><span>Stripe</span><span>Prisma</span></div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-media gradient-3"></div>
+                        <h3>Mobile Banking App</h3>
+                        <p>Secure mobile experience with biometric auth and smart budgeting.</p>
+                        <div class="tags"><span>React Native</span><span>Node</span><span>JWT</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2>Skills</h2>
+                <div class="skills">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span>
+                    <span>React</span><span>Next.js</span><span>Node.js</span><span>Express</span>
+                    <span>REST</span><span>GraphQL</span><span>PostgreSQL</span><span>MongoDB</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section">
+            <div class="container">
+                <h2>Experience</h2>
+                <ol class="timeline">
+                    <li>
+                        <div class="time">2023 — Present</div>
+                        <div class="content">
+                            <h3>Senior Fullstack Developer • Freelance</h3>
+                            <p>Leading end‑to‑end product delivery for startups; hands‑on with architecture, DX, and performance.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="time">2021 — 2023</div>
+                        <div class="content">
+                            <h3>Frontend Engineer • Product Co.</h3>
+                            <p>Shipped design system and accessibility overhaul; 35% faster page loads.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="time">2019 — 2021</div>
+                        <div class="content">
+                            <h3>Software Engineer • Agency</h3>
+                            <p>Delivered 20+ client projects across e‑commerce and finance.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="section">
+            <div class="container grid two">
+                <div>
+                    <h2>Education</h2>
+                    <p>B.Sc. in Computer Science — Cairo University</p>
+                </div>
+                <div class="card">
+                    <h3>Certifications</h3>
+                    <ul class="list">
+                        <li>Google UX Foundations</li>
+                        <li>AWS Cloud Practitioner</li>
+                        <li>Meta React Professional</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section id="stats" class="section">
+            <div class="container">
+                <h2>By the numbers</h2>
+                <div class="grid three stat-grid">
+                    <div class="stat"><div class="num">20+</div><div class="label">Projects</div></div>
+                    <div class="stat"><div class="num">5<span class="unit">yrs</span></div><div class="label">Experience</div></div>
+                    <div class="stat"><div class="num">98%</div><div class="label">Client Satisfaction</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="section">
+            <div class="container">
+                <h2>What clients say</h2>
+                <div class="grid three testimonials">
+                    <blockquote class="quote">
+                        <p>“Momen elevated our product quality and velocity. Exceptional attention to detail.”</p>
+                        <footer>— Product Lead, SaaS</footer>
+                    </blockquote>
+                    <blockquote class="quote">
+                        <p>“Clear communication, reliable delivery, and superb UX instincts.”</p>
+                        <footer>— Founder, Fintech</footer>
+                    </blockquote>
+                    <blockquote class="quote">
+                        <p>“Turned a complex brief into a delightful app. Highly recommended.”</p>
+                        <footer>— CTO, HealthTech</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="section">
+            <div class="container">
+                <h2>FAQ</h2>
+                <div class="faq">
+                    <details>
+                        <summary>Do you take on new projects?</summary>
+                        <p>Yes — reach out with scope, timeline, and goals to get started.</p>
+                    </details>
+                    <details>
+                        <summary>What is your typical stack?</summary>
+                        <p>React/Next.js, TypeScript, Node.js, PostgreSQL. I adapt to team standards.</p>
+                    </details>
+                    <details>
+                        <summary>Do you provide design as well?</summary>
+                        <p>I collaborate with designers and can translate Figma into robust systems.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container grid two">
+                <div>
+                    <h2>Let’s work together</h2>
+                    <p>Have a question or a project in mind? I’d love to hear about it.</p>
+                </div>
+                <div class="card contact-card">
+                    <p><strong>Email:</strong> hello@example.com</p>
+                    <p><strong>Phone:</strong> +00 000 0000</p>
+                    <a href="mailto:hello@example.com" class="btn btn-primary">Start a conversation</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container footer-inner">
+            <p>© <span id="y">2025</span> Momen Mohamed. All rights reserved.</p>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/" target="_blank" rel="noreferrer noopener">View on GitHub</a>
+        </div>
+    </footer>
+</body>
+</html>
+
+
